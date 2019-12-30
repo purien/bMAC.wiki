@@ -22,7 +22,7 @@ P permutations are defined as:
 ![Permutation](https://github.com/purien/bMAC/blob/master/image002.png)
 
 ###
-![Permutation](https://github.com/purien/bMAC/blob/master/image011.png)
+![Permutation](https://github.com/purien/bMAC/blob/master/image007.png)
 
 s1 is in the range 1...p-1
 
@@ -33,7 +33,7 @@ gk (generator in Z/pZ) is computed as:
 
 The parameters {g2,s1,g1} required by a permuation P, are computed from a pseudo random number generator, using a 32 bits seed.
 
-The figure below shows the distribution of the bMAC computing time for a set of 1418 pseudo random permuations.
+The figure below shows the distribution of the bMAC computing time for a set of 1418 pseudo random permutations.
 
 ### 
 ![Computing Time Distribution](https://github.com/purien/bMAC/blob/master/bmac_dist.jpg)
