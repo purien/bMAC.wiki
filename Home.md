@@ -5,4 +5,34 @@ The goal of the bijective MAC (bMAC) is to compute an integrity value, which can
 In classical keyed MACs, MAC is computing according to a fixed order.
 
 In the bijective MAC, the content of m addresses {A(0)...A(m-1)} is hashed according to a hash function H, and a permutation P(x) (i.e. bijective application with x in the range 0...m-1) so that :
+### 
+![bMAC](https://github.com/purien/bMAC/blob/master/image009.png)
+
+For time stamped bMAC (bMAC_TS), the computing time (cT) is exored with the bMAC :
+### bMAC_TS = bMAC exor cT
+
+The bMAC.ino demonstration code targets an Arduino nano, including an ATmega328 processor, 16MHz clock, 32KB FLASH (including 2KB bootloader), 2KB SRAM, 1KB EEPROM.
+
+The ATmega328 memory size is therefore m= (32+2+1)KB = 35840 bytes.
+
+bMMAC.ino works with a safe  prime p=35879 (p>m), p=2q+1 (q=17939), with p=7 mod 8
+
+P permutations are defined as:
+### 
+![Permutation](https://github.com/purien/bMAC/blob/master/image002.png)
+
+###
+![Permutation](https://github.com/purien/bMAC/blob/master/image011.png)
+
+s1 is in the range 1...p-1
+
+gk (generator in Z/pZ) is computed as:
+
+### 
+![Generator](https://github.com/purien/bMAC/blob/master/image004.gif)
+
+
+
+
+
 
