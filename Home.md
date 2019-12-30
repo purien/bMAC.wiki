@@ -31,8 +31,8 @@ gk (generator in Z/pZ) is computed as:
 ### 
 ![Generator](https://github.com/purien/bMAC/blob/master/image004.gif)
 
-
-
+### 
+![Computing Time Distribution](https://github.com/purien/bMAC/blob/master/bmac_dist.jpg)
 
 
 
