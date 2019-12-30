@@ -1,5 +1,7 @@
 Welcome to the bMAC wiki!
 
+bMAC.ino ([https://github.com/purien/bMAC/blob/master/bMAC.ino](https://github.com/purien/bMAC/blob/master/bMAC.ino)) is a test program, written for for Arduino Nano, which implements the bijective MAC Time Stamped (bMAC_TS) algorithm.
+
 The goal of the bijective MAC (bMAC) is to compute an integrity value, which cannot be guessed by malicious software.
 
 In classical keyed MACs, MAC is computing according to a fixed order.
