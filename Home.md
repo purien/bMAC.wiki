@@ -15,7 +15,7 @@ The bMAC.ino demonstration code targets an Arduino nano, including an ATmega328 
 
 The ATmega328 memory size is therefore m= (32+2+1)KB = 35840 bytes.
 
-bMMAC.ino works with a safe  prime p=35879 (p>m), p=2q+1 (q=17939), with p=7 mod 8
+bMAC.ino works with a safe  prime p=35879 (p>m), p=2q+1 (q=17939), with p=7 mod 8
 
 P permutations are defined as:
 ### 
