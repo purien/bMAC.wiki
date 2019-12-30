@@ -42,7 +42,8 @@ The figure below shows the distribution of the bMAC computing time for a set of 
 
 For 3 standard deviations (3x3105) the computing time entropy is about 10 bits.
 
-bMAC.ino generates bMAC calculation for random permutations P. A screen copy is displayed below
+bMAC.ino generates bMAC calculations for random permutations P. 
+A screen copy is displayed below.
 
 ###
 ![bMAC at run time](https://github.com/purien/bMAC/blob/master/bMAC_run.jpg)
