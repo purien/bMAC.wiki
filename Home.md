@@ -31,6 +31,10 @@ gk (generator in Z/pZ) is computed as:
 ### 
 ![Generator](https://github.com/purien/bMAC/blob/master/image004.gif)
 
+The parameters {g2,s1,g1} required by a permuation P, are computed from a pseudo random number generator, using a 32 bits seed.
+
+The figure below shows the distribution of the bMAC computing time for a set of 1418 pseudo random permpuations.
+
 ### 
 ![Computing Time Distribution](https://github.com/purien/bMAC/blob/master/bmac_dist.jpg)
 
