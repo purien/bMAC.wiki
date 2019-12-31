@@ -24,7 +24,7 @@ P permutations are defined as:
 ![Permutation](https://github.com/purien/bMAC/blob/master/image002.png)
 
 ###
-![Permutation](https://github.com/purien/bMAC/blob/master/image007.png)
+![Permutation](https://github.com/purien/bMAC/blob/master/image002.gif)
 
 s1 is in the range 1...p-1
 
