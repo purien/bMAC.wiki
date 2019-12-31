@@ -35,7 +35,7 @@ gk (generator in Z/pZ) is computed as:
 
 The parameters {g2,s1,g1} required by a permuation P, are computed from a pseudo random number generator, using a 32 bits seed.
 
-The hash function (H) Keccak-256.
+The hash function (H) is Keccak-256.
 
 The figure below shows the distribution of the bMAC computing time for a set of 1418 pseudo random permutations.
 
